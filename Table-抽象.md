@@ -2,9 +2,10 @@
 ## 方案一（临时方案）：
 
 描述方式：一个 Table
+
 列通过 columns配置，改方案不够通用，现已作废，方案二更为通用
 
-数据格式：
+### 数据格式：
 
 ```json
 {
@@ -100,9 +101,10 @@
 ## 方案二（通用方案）：
 
 描述方式：1 Table + N TableColumn + N TableColumnGroup + N 其它组件
+
 列通过 TableColumn、TableColumnGroup 组合更加通用
 
-数据格式：
+### 数据格式：
 
 ```json
 {
