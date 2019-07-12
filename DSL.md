@@ -6,42 +6,9 @@
     "title": "模板管理",
     "components": {
         "2WEKaVNO": {
-            "childNodes": [],
             "componentName": "Table",
             "props": {
                 "bordered": true,
-                "columns_": [
-                    {
-                        "dataIndex": "id",
-                        "key": "id",
-                        "title": "ID"
-                    },
-                    {
-                        "dataIndex": "name",
-                        "key": "name",
-                        "title": "模板名"
-                    },
-                    {
-                        "dataIndex": "status",
-                        "key": "status",
-                        "title": "状态"
-                    },
-                    {
-                        "dataIndex": "timestampC",
-                        "key": "timestampC",
-                        "title": "创建时间"
-                    },
-                    {
-                        "dataIndex": "timestampU",
-                        "key": "timestampU",
-                        "title": "操作时间"
-                    },
-                    {
-                        "dataIndex": "action",
-                        "key": "action",
-                        "title": "操作"
-                    }
-                ],
                 "dataSource": "$parent.data",
                 "loading": "$parent.loading",
                 "rowKey": "id"
@@ -52,9 +19,6 @@
             ]
         },
         "46Juzcyx": {
-            "childNodes": [
-                "2WEKaVNO"
-            ],
             "componentName": "Request",
             "events": {
                 "request-start": "form-submit-123"
@@ -65,7 +29,6 @@
             }
         },
         "Tp23lPdS": {
-            "childNodes": [],
             "componentName": "Form",
             "events": {
                 "form-submit": "form-submit-123"
@@ -134,10 +97,6 @@
             }
         },
         "eWRhpRV": {
-            "childNodes": [
-                "Tp23lPdS",
-                "46Juzcyx"
-            ],
             "componentName": "Page",
             "props": {
                 "background": "#ffffff"
